@@ -27,6 +27,3 @@ Thumbs.db
 # *.joblib
 # *.h5
 
-# Datos (descomenta si no quieres subir los datasets)
-# data/
-# *.csv
