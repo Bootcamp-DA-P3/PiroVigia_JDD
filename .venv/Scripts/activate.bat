@@ -8,7 +8,7 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
-set "VIRTUAL_ENV=C:\Users\javi-\Bootcamp\Proyectos_finales\PROYECTO FINAL\Pirovigia_JDD\.venv"
+set "VIRTUAL_ENV=C:\Users\deco\Desktop\PiroVigia_JDD\.venv"
 
 if not defined PROMPT set PROMPT=$P$G
 
