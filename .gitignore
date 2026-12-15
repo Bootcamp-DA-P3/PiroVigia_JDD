@@ -15,7 +15,6 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Configuración local del editor
-.vscode/
 .idea/
 
 # Archivos del sistema
@@ -27,6 +26,3 @@ Thumbs.db
 # *.joblib
 # *.h5
 
-# Datos (descomenta si no quieres subir los datasets)
-# data/
-# *.csv
