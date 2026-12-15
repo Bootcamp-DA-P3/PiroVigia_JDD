@@ -1,0 +1,42 @@
+# PiroVigía - dependencias del proyecto
+# Probado en Python 3.13 (instalación limpia + pip check sin conflictos).
+# Recomendado: Python 3.11 o superior.
+
+# --- Datos y base de datos ---
+pandas==3.1.2
+numpy==2.5.5
+pyarrow==26.0.1          # lectura/escritura rápida en parquet
+SQLAlchemy==2.1.10       # conexión a SQLite/PostgreSQL (SQL desde Python)
+
+# --- Geoespacial ---
+geopandas==1.2.1
+shapely==2.2.0
+pyproj==3.8.0
+
+# --- Ingesta (FIRMS, Open-Meteo, AEMET) ---
+requests==2.34.2
+python-dotenv==1.2.4     # guarda MAP_KEY en .env, fuera del repo
+
+# --- Machine Learning ---
+scikit-learn==1.10.0     # DBSCAN, Isolation Forest, modelo de riesgo
+scipy==1.18.1
+joblib==1.6.0            # guardar/cargar modelos entrenados
+
+# --- Visualización y mapas ---
+folium==1.0.0
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly==7.2.0
+
+# --- App Streamlit ---
+streamlit==1.68.0
+streamlit-folium==0.28.1
+
+# --- Exportación a Excel (KPIs) ---
+openpyxl==3.1.5
+XlsxWriter==3.3.6
+
+# --- Desarrollo ---
+ipykernel==7.4.0
+jupyterlab==4.7.0
+pytest==9.2.0
