@@ -15,7 +15,6 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Configuración local del editor
-.vscode/
 .idea/
 
 # Archivos del sistema
