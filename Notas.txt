@@ -2,3 +2,4 @@ Hemos creado el git y las ramas para trabajar cada uno.
 descargado los csv de españa de 2018 a 2025 .
 hemos añadido el readme , el gitignore
 hemos creado un kamban para la organizacion de tareas
+hemos unificado los csv
